@@ -21,6 +21,10 @@ epoch = 3.1
 path = 'contracts/supply-chain-attestation.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.supply-expiration-oracle]
+path = 'contracts/supply-expiration-oracle.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
